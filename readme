@@ -1,0 +1,43 @@
+# Design Patterns with Java - Learning Project
+
+This repository serves as a learning project for understanding and implementing various design patterns using Java. Each design pattern is implemented in a separate, focused project with a specific thematic context to demonstrate its practical application.
+
+## Purpose
+
+The main goals of this project are:
+- Learn and understand common design patterns
+- Practice implementing patterns in real-world scenarios
+- Keep implementations simple and focused
+- Document the context and usage of each pattern
+
+## Design Patterns Covered
+
+| Pattern | Description | Project Context | Status |
+|---------|-------------|-----------------|--------|
+| Strategy | Define a family of algorithms, encapsulate each one, and make them interchangeable | [Sorting Algorithms Visualizer](./Strategy_SortingAlgorithms/) | ✅ Complete |
+| Singleton | Ensure a class has only one instance and provide a global point of access to it | [Link to Singleton](./Singleton/) | 🚧 Planned |
+| Factory | Define an interface for creating objects, but let subclasses decide which class to instantiate | [Link to Factory](./Factory/) | 🚧 Planned |
+| Observer | Define a one-to-many dependency between objects | [Link to Observer](./Observer/) | 🚧 Planned |
+| Builder | Separate the construction of a complex object from its representation | [Link to Builder](./Builder/) | 🚧 Planned |
+| MVC | Separate application logic into Model, View, and Controller | [Link to MVC](./MVC/) | 🚧 Planned |
+| Decorator | Attach additional responsibilities to an object dynamically | [Link to Decorator](./Decorator/) | 🚧 Planned |
+| Command | Encapsulate a request as an object | [Link to Command](./Command/) | 🚧 Planned |
+
+## How to Use This Repository
+
+Each pattern directory contains:
+1. A README explaining the pattern and its use case
+2. A practical example implementation
+3. Instructions on running the example
+4. Documentation of key learning points
+
+## Completed Projects
+
+### Strategy Pattern - Sorting Algorithms
+A console-based sorting visualizer that demonstrates how different sorting algorithms (Bubble Sort, Quick Sort, Merge Sort, Selection Sort, Insertion Sort) can be swapped at runtime using the Strategy pattern. Includes performance comparisons and different test data generators.
+
+## Project Status
+
+🚧 This project is under active development. Patterns will be implemented one at a time.
+
+**Current Progress**: 1/8 patterns completed
